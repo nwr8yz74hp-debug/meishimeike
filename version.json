@@ -1,10 +1,20 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/meishimeike/releases/download/v1.1/meishimeike-v1.1.apk",
-  "notes": "空间版界面：固定排版/自由导图双模式、更新按钮抓官方源、今日/搜索标签；数据655条（2020-2026，含12月31日最新），只记事实标出处。",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/meishimeike/releases/download/v1.2/meishimeike-v1.2.apk",
+  "notes": "新增一键展开/一键折叠：固定排版与自由导图均可一键全展开或全折叠；数据655条不变。",
   "history": [
-    {"versionName": "1.1", "notes": "空间版界面：双模式导图、更新、今日、搜索；数据655条"},
-    {"versionName": "1.0", "notes": "首版：359条官方大事，年月日展开，搜索，原文出处"}
+    {
+      "versionName": "1.2",
+      "notes": "新增一键展开/一键折叠（双模式）"
+    },
+    {
+      "versionName": "1.1",
+      "notes": "空间版界面：双模式导图、更新、今日、搜索；数据655条"
+    },
+    {
+      "versionName": "1.0",
+      "notes": "首版：359条官方大事，年月日展开，搜索，原文出处"
+    }
   ]
 }
