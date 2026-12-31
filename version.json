@@ -2,11 +2,11 @@
   "versionCode": 4,
   "versionName": "1.3",
   "apkUrl": "https://github.com/nwr8yz74hp-debug/meishimeike/releases/download/v1.3/meishimeike-v1.3.apk",
-  "notes": "修复状态栏/导航栏适配：标题不再与状态栏重叠，底部标签避让手势条；功能与655条数据不变。",
+  "notes": "状态栏/导航栏适配 + 新年开屏（12月31日-1月3日新年快乐，点任意处跳过）；功能与655条数据不变。",
   "history": [
     {
       "versionName": "1.3",
-      "notes": "状态栏/导航栏/挖孔屏 insets 适配"
+      "notes": "状态栏/导航栏/挖孔适配 + 新年开屏祝福"
     },
     {
       "versionName": "1.2",
