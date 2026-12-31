@@ -1,9 +1,13 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/meishimeike/releases/download/v1.3/meishimeike-v1.3.apk",
-  "notes": "状态栏/导航栏适配 + 新年开屏（12月31日-1月3日新年快乐，点任意处跳过）；功能与655条数据不变。",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/meishimeike/releases/download/v1.4/meishimeike-v1.4.apk",
+  "notes": "修复v1.3打开闪退（低版本安卓兼容）；状态栏适配+新年开屏不变。",
   "history": [
+    {
+      "versionName": "1.4",
+      "notes": "修复闪退：insets兼容+开屏兜底"
+    },
     {
       "versionName": "1.3",
       "notes": "状态栏/导航栏/挖孔适配 + 新年开屏祝福"
